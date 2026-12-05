@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لمة — Lamma</title>
+<meta name="description" content="لمة: احجز مزوّدي خدمات تجمّعاتك ومناسباتك في عُمان. Lamma: book trusted providers for your gatherings and events in Oman.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: light dark;
+    --bg:#FAF8F5; --card:#FFFFFF; --fg:#17161A; --muted:#6B655F; --border:#E5DFD8;
+    --primary:#C94F3A; --primary-press:#A83E2C; --accent:#F6EDEA; --wa:#25D366; }
+  @media (prefers-color-scheme: dark) { :root {
+    --bg:#17161A; --card:#211F23; --fg:#FAF8F5; --muted:#B8B1AA; --border:#3A363C; --accent:#2A2224; } }
+  * { box-sizing: border-box; }
+  html, body { margin:0; }
+  body { min-height:100vh; background:var(--bg); color:var(--fg);
+         font-family:"IBM Plex Sans Arabic", -apple-system, "Segoe UI", Tahoma, sans-serif;
+         display:flex; flex-direction:column; align-items:center; padding:48px 16px 32px; }
+  main { width:100%; max-width:440px; display:flex; flex-direction:column; align-items:center; text-align:center; }
+  .logo { width:84px; height:84px; margin-bottom:16px; }
+  h1 { font-size:40px; font-weight:700; margin:0; line-height:1.1; }
+  h1 span { display:block; font-size:18px; font-weight:500; color:var(--muted); margin-top:6px; }
+  .tagline { font-size:17px; line-height:1.8; margin:20px 0 4px; }
+  .tagline-en { direction:ltr; font-size:14px; line-height:1.6; color:var(--muted); margin:0 0 28px; }
+  .wa { display:flex; align-items:center; justify-content:center; gap:10px; width:100%;
+        background:var(--primary); color:#fff; text-decoration:none; border-radius:12px;
+        padding:15px 18px; font-size:16px; font-weight:600; }
+  .wa:active { background:var(--primary-press); }
+  .wa svg { width:22px; height:22px; flex:none; }
+  .wa small { display:block; font-size:12px; font-weight:400; opacity:.9; direction:ltr; }
+  .card { width:100%; background:var(--card); border:1px solid var(--border); border-radius:12px; margin-top:20px; overflow:hidden; }
+  .card a { display:flex; justify-content:space-between; align-items:center; padding:14px 16px;
+            color:var(--fg); text-decoration:none; font-size:15px; border-top:1px solid var(--border); }
+  .card a:first-child { border-top:0; }
+  .card a .en { direction:ltr; color:var(--muted); font-size:13px; }
+  .support { font-size:13px; color:var(--muted); line-height:1.8; margin-top:24px; }
+  .support .en { direction:ltr; display:block; }
+  footer { margin-top:auto; padding-top:32px; font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="لمة Lamma" width="84" height="84">
+  <h1>لمة<span>Lamma</span></h1>
+
+  <p class="tagline">احجز مزوّدي خدمات تجمّعاتك ومناسباتك في عُمان — قهوة مختصة، طبخ، تصوير، حلويات وديكور — من تطبيق واحد.</p>
+  <p class="tagline-en">Book trusted providers for your gatherings and events in Oman — specialty coffee, private chefs, photography, desserts and décor — in one app.</p>
+
+  <a class="wa" href="https://wa.me/96877846469" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.08c-.24.68-1.42 1.32-1.96 1.37-.5.05-1.13.07-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2.01.89 2.16.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.61 2 1.11.99 2.04 1.3 2.33 1.45.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.71-.17 1.39z"/></svg>
+    <span>تواصل معنا على واتساب<small>Contact us on WhatsApp · +968 7784 6469</small></span>
+  </a>
+
+  <nav class="card" aria-label="روابط · Links">
+    <a href="https://terms.lammah.website/">الشروط والأحكام <span class="en">Terms &amp; Conditions</span></a>
+    <a href="https://terms.lammah.website/customers.html">سياسة الإلغاء والاسترداد <span class="en">Cancellation policy</span></a>
+    <!-- Privacy policy link: add once a privacy page exists (CONTEXT.md §53). -->
+  </nav>
+
+  <p class="support">الدعم: واتساب ‎+968 7784 6469‎ — نرد عليك بأقرب وقت.
+    <span class="en">Support: WhatsApp +968 7784 6469 — we'll get back to you as soon as we can.</span></p>
+</main>
+<footer>© 2026 لمة · Lamma</footer>
+</body>
+</html>
